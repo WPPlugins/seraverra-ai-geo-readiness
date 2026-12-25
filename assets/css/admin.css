@@ -1,0 +1,10 @@
+.seraverra-wrap .card { max-width: 760px; padding: 16px 20px; }
+.seraverra-run label { display: block; margin-bottom: 6px; }
+.seraverra-run .spinner { float: none; vertical-align: middle; }
+.seraverra-verdict { display: flex; gap: 20px; align-items: center; margin: 12px 0; }
+.seraverra-grade { font-size: 56px; font-weight: 700; line-height: 1; border: 2px solid #1d2327; border-radius: 8px; padding: 10px 18px; }
+.seraverra-cats { margin: 12px 0; }
+.seraverra-finding { border-left: 4px solid #d63638; padding: 4px 12px; margin: 16px 0; }
+.seraverra-locked ul { list-style: disc; margin-left: 20px; }
+.seraverra-blocked { border-left: 4px solid #d63638; }
+.seraverra-foot { color: #646970; margin-top: 16px; }
